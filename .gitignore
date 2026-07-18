@@ -22,3 +22,7 @@ secrets.json
 
 # raw screenshot captures (full-desktop, may contain personal info) — curated crops live in store/assets/screenshots/
 /screenshots/
+
+# large training datasets — download sources in linkguard-model/data/README.md
+linkguard-model/data/PhiUSIIL_Phishing_URL_Dataset.csv
+linkguard-model/data/raw/
